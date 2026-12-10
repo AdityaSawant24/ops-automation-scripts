@@ -1,0 +1,20 @@
+[
+  {
+    "service": "payment-service",
+    "version": "v2.14.0",
+    "deployed_at": "2026-03-15T13:58:00Z",
+    "deployed_by": "ci-pipeline"
+  },
+  {
+    "service": "order-service",
+    "version": "v5.2.1",
+    "deployed_at": "2026-03-15T09:10:00Z",
+    "deployed_by": "ci-pipeline"
+  },
+  {
+    "service": "recommendation-api",
+    "version": "v1.8.0",
+    "deployed_at": "2026-03-15T14:05:00Z",
+    "deployed_by": "ci-pipeline"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ALR-1001",
+    "timestamp": "2026-03-15T14:12:00Z",
+    "service": "payment-service",
+    "severity": "critical",
+    "title": "Error rate above 5% for 5 minutes",
+    "source": "monitoring"
+  },
+  {
+    "id": "ALR-1002",
+    "timestamp": "2026-03-15T14:20:00Z",
+    "service": "order-service",
+    "severity": "warning",
+    "title": "p95 latency above 1500 ms",
+    "source": "monitoring"
+  },
+  {
+    "id": "ALR-1003",
+    "timestamp": "2026-03-15T14:25:00Z",
+    "service": "reporting-service",
+    "severity": "info",
+    "title": "Nightly export finished late",
+    "source": "monitoring"
+  },
+  {
+    "id": "ALR-1004",
+    "timestamp": "2026-03-15T14:30:00Z",
+    "service": "recommendation-api",
+    "severity": "critical",
+    "title": "Pod restarts above 5 in 10 minutes (OOMKilled)",
+    "source": "kubernetes"
+  }
+]

@@ -1,0 +1,168 @@
+2026-03-15 14:00:03 INFO  [order-service] Request completed in 64 ms
+2026-03-15 14:00:09 ERROR [auth-service] Token validation failed for user_id=4078
+2026-03-15 14:00:14 INFO  [order-service] Cache refreshed (234 keys)
+2026-03-15 14:00:27 INFO  [order-service] Request completed in 302 ms
+2026-03-15 14:00:27 INFO  [payment-service] Health check ok
+2026-03-15 14:00:40 INFO  [payment-service] User session created
+2026-03-15 14:00:41 INFO  [payment-service] Cache refreshed (318 keys)
+2026-03-15 14:01:04 INFO  [inventory-service] Health check ok
+2026-03-15 14:01:31 INFO  [inventory-service] Cache refreshed (331 keys)
+2026-03-15 14:01:34 INFO  [auth-service] User session created
+2026-03-15 14:01:36 INFO  [order-service] User session created
+2026-03-15 14:01:44 INFO  [payment-service] Cache refreshed (288 keys)
+2026-03-15 14:01:59 INFO  [auth-service] Health check ok
+2026-03-15 14:02:02 INFO  [payment-service] Cache refreshed (194 keys)
+2026-03-15 14:02:08 ERROR [inventory-service] NullPointerException in StockUpdater.apply (sku=fe3620)
+2026-03-15 14:02:22 WARN  [payment-service] Retrying call to bank-api (attempt 1)
+2026-03-15 14:02:42 INFO  [auth-service] User session created
+2026-03-15 14:02:44 INFO  [inventory-service] User session created
+2026-03-15 14:02:45 INFO  [auth-service] Request completed in 256 ms
+2026-03-15 14:02:53 INFO  [auth-service] User session created
+2026-03-15 14:03:00 INFO  [auth-service] Cache refreshed (84 keys)
+2026-03-15 14:03:05 INFO  [order-service] Health check ok
+2026-03-15 14:03:06 WARN  [inventory-service] Slow query took 1190 ms
+2026-03-15 14:03:26 INFO  [inventory-service] Health check ok
+2026-03-15 14:03:28 ERROR [auth-service] Token validation failed for user_id=1003
+2026-03-15 14:03:31 INFO  [order-service] Cache refreshed (164 keys)
+2026-03-15 14:03:44 INFO  [payment-service] User session created
+2026-03-15 14:03:51 INFO  [inventory-service] User session created
+2026-03-15 14:03:56 INFO  [inventory-service] Cache refreshed (381 keys)
+2026-03-15 14:04:10 WARN  [order-service] Connection pool at 97% capacity
+2026-03-15 14:04:23 INFO  [payment-service] Health check ok
+2026-03-15 14:04:23 INFO  [payment-service] User session created
+2026-03-15 14:04:24 INFO  [auth-service] Cache refreshed (328 keys)
+2026-03-15 14:04:30 INFO  [payment-service] Health check ok
+2026-03-15 14:04:47 INFO  [auth-service] User session created
+2026-03-15 14:04:58 WARN  [auth-service] Connection pool at 88% capacity
+2026-03-15 14:05:06 ERROR [order-service] Failed to write order to database: connection refused (order_id=73262)
+2026-03-15 14:05:16 INFO  [auth-service] User session created
+2026-03-15 14:05:22 INFO  [auth-service] Request completed in 132 ms
+2026-03-15 14:05:46 INFO  [payment-service] Cache refreshed (261 keys)
+2026-03-15 14:05:47 INFO  [order-service] User session created
+2026-03-15 14:05:49 INFO  [auth-service] Health check ok
+2026-03-15 14:05:51 INFO  [order-service] Health check ok
+2026-03-15 14:06:01 INFO  [inventory-service] Health check ok
+2026-03-15 14:06:16 WARN  [order-service] Connection pool at 97% capacity
+2026-03-15 14:06:21 INFO  [inventory-service] User session created
+2026-03-15 14:06:26 ERROR [payment-service] Timeout calling bank-api after 3189 ms (txn=b5232d)
+2026-03-15 14:06:35 INFO  [payment-service] Request completed in 391 ms
+2026-03-15 14:06:41 WARN  [order-service] Retrying call to bank-api (attempt 1)
+2026-03-15 14:06:47 INFO  [order-service] Health check ok
+2026-03-15 14:06:48 INFO  [order-service] User session created
+2026-03-15 14:06:51 INFO  [payment-service] User session created
+2026-03-15 14:06:52 INFO  [inventory-service] Cache refreshed (99 keys)
+2026-03-15 14:07:03 INFO  [auth-service] Request completed in 70 ms
+2026-03-15 14:07:20 INFO  [order-service] Cache refreshed (251 keys)
+2026-03-15 14:07:30 INFO  [payment-service] Request completed in 186 ms
+2026-03-15 14:07:32 INFO  [payment-service] Request completed in 246 ms
+2026-03-15 14:07:32 WARN  [inventory-service] Connection pool at 96% capacity
+2026-03-15 14:07:34 INFO  [payment-service] User session created
+2026-03-15 14:07:38 INFO  [order-service] Health check ok
+2026-03-15 14:07:43 INFO  [inventory-service] Request completed in 306 ms
+2026-03-15 14:07:56 WARN  [auth-service] Connection pool at 84% capacity
+2026-03-15 14:08:10 INFO  [order-service] Health check ok
+2026-03-15 14:08:12 INFO  [payment-service] Cache refreshed (29 keys)
+2026-03-15 14:08:13 INFO  [payment-service] Health check ok
+2026-03-15 14:08:21 ERROR [inventory-service] NullPointerException in StockUpdater.apply (sku=09420a)
+2026-03-15 14:08:27 INFO  [inventory-service] Cache refreshed (235 keys)
+2026-03-15 14:08:28 INFO  [order-service] User session created
+2026-03-15 14:08:29 INFO  [payment-service] User session created
+2026-03-15 14:08:41 INFO  [order-service] Cache refreshed (90 keys)
+2026-03-15 14:09:07 INFO  [order-service] Request completed in 63 ms
+2026-03-15 14:09:16 INFO  [order-service] Cache refreshed (86 keys)
+2026-03-15 14:09:17 INFO  [order-service] User session created
+2026-03-15 14:09:17 INFO  [payment-service] Cache refreshed (62 keys)
+2026-03-15 14:09:21 WARN  [inventory-service] Retrying call to bank-api (attempt 1)
+2026-03-15 14:09:34 INFO  [inventory-service] Cache refreshed (65 keys)
+2026-03-15 14:09:38 WARN  [payment-service] Retrying call to bank-api (attempt 2)
+2026-03-15 14:09:52 INFO  [auth-service] User session created
+2026-03-15 14:10:16 INFO  [order-service] Cache refreshed (341 keys)
+2026-03-15 14:10:16 INFO  [payment-service] Health check ok
+2026-03-15 14:10:19 INFO  [order-service] Cache refreshed (248 keys)
+2026-03-15 14:10:30 INFO  [inventory-service] Request completed in 357 ms
+2026-03-15 14:10:32 INFO  [auth-service] Cache refreshed (29 keys)
+2026-03-15 14:11:09 ERROR [payment-service] Timeout calling bank-api after 3158 ms (txn=4a1cf6)
+2026-03-15 14:11:10 INFO  [inventory-service] Cache refreshed (326 keys)
+2026-03-15 14:11:10 INFO  [payment-service] Cache refreshed (206 keys)
+2026-03-15 14:11:13 INFO  [auth-service] Health check ok
+2026-03-15 14:11:15 INFO  [payment-service] User session created
+2026-03-15 14:11:19 ERROR [payment-service] Timeout calling bank-api after 3059 ms (txn=2b4151)
+2026-03-15 14:11:21 WARN  [auth-service] Slow query took 870 ms
+2026-03-15 14:11:22 WARN  [auth-service] Retrying call to bank-api (attempt 2)
+2026-03-15 14:11:32 ERROR [order-service] Failed to write order to database: connection refused (order_id=21908)
+2026-03-15 14:11:34 INFO  [inventory-service] Cache refreshed (372 keys)
+2026-03-15 14:11:36 ERROR [payment-service] Timeout calling bank-api after 3004 ms (txn=75baca)
+2026-03-15 14:11:40 ERROR [payment-service] Timeout calling bank-api after 3179 ms (txn=475353)
+2026-03-15 14:11:46 INFO  [inventory-service] Cache refreshed (47 keys)
+2026-03-15 14:11:52 ERROR [payment-service] Timeout calling bank-api after 3102 ms (txn=15555f)
+2026-03-15 14:11:53 INFO  [payment-service] Cache refreshed (240 keys)
+2026-03-15 14:11:54 ERROR [payment-service] Timeout calling bank-api after 3168 ms (txn=c76eb3)
+2026-03-15 14:12:00 INFO  [payment-service] Request completed in 357 ms
+2026-03-15 14:12:01 INFO  [order-service] User session created
+2026-03-15 14:12:04 ERROR [payment-service] Timeout calling bank-api after 3084 ms (txn=820475)
+2026-03-15 14:12:04 ERROR [payment-service] Timeout calling bank-api after 3175 ms (txn=931b7f)
+2026-03-15 14:12:06 INFO  [inventory-service] Request completed in 341 ms
+2026-03-15 14:12:17 ERROR [payment-service] Timeout calling bank-api after 3025 ms (txn=6f7584)
+2026-03-15 14:12:18 ERROR [payment-service] Timeout calling bank-api after 3073 ms (txn=ede84a)
+2026-03-15 14:12:33 INFO  [inventory-service] Cache refreshed (58 keys)
+2026-03-15 14:12:39 ERROR [payment-service] Timeout calling bank-api after 3003 ms (txn=f6ffd8)
+2026-03-15 14:12:49 ERROR [payment-service] Timeout calling bank-api after 3140 ms (txn=660419)
+2026-03-15 14:12:54 ERROR [order-service] Failed to write order to database: connection refused (order_id=74742)
+2026-03-15 14:13:05 INFO  [auth-service] Cache refreshed (87 keys)
+2026-03-15 14:13:07 ERROR [payment-service] Timeout calling bank-api after 3050 ms (txn=060060)
+2026-03-15 14:13:10 INFO  [inventory-service] User session created
+2026-03-15 14:13:13 INFO  [order-service] Request completed in 317 ms
+2026-03-15 14:13:19 INFO  [inventory-service] Cache refreshed (212 keys)
+2026-03-15 14:13:20 ERROR [auth-service] Token validation failed for user_id=7525
+2026-03-15 14:13:23 ERROR [payment-service] Timeout calling bank-api after 3099 ms (txn=271dfd)
+2026-03-15 14:13:23 INFO  [inventory-service] User session created
+2026-03-15 14:13:27 ERROR [payment-service] Timeout calling bank-api after 3048 ms (txn=bf27a3)
+2026-03-15 14:13:29 INFO  [inventory-service] Cache refreshed (218 keys)
+2026-03-15 14:13:38 INFO  [auth-service] Request completed in 380 ms
+2026-03-15 14:13:48 ERROR [payment-service] Timeout calling bank-api after 3012 ms (txn=8fafbe)
+2026-03-15 14:13:51 ERROR [payment-service] Timeout calling bank-api after 3102 ms (txn=6828bd)
+2026-03-15 14:13:53 ERROR [payment-service] Timeout calling bank-api after 3162 ms (txn=4c3e81)
+2026-03-15 14:14:08 INFO  [inventory-service] Cache refreshed (164 keys)
+2026-03-15 14:14:08 INFO  [order-service] Request completed in 109 ms
+2026-03-15 14:14:14 INFO  [auth-service] User session created
+2026-03-15 14:14:15 INFO  [inventory-service] Request completed in 105 ms
+2026-03-15 14:14:19 INFO  [auth-service] User session created
+2026-03-15 14:14:21 WARN  [auth-service] Slow query took 1554 ms
+2026-03-15 14:14:41 INFO  [inventory-service] Request completed in 301 ms
+2026-03-15 14:14:41 INFO  [order-service] User session created
+2026-03-15 14:15:19 WARN  [payment-service] Slow query took 866 ms
+2026-03-15 14:15:21 INFO  [inventory-service] Cache refreshed (314 keys)
+2026-03-15 14:15:23 INFO  [order-service] Request completed in 158 ms
+2026-03-15 14:15:24 INFO  [order-service] User session created
+2026-03-15 14:15:28 ERROR [payment-service] Timeout calling bank-api after 3057 ms (txn=4f0aaf)
+2026-03-15 14:15:37 WARN  [payment-service] Retrying call to bank-api (attempt 3)
+2026-03-15 14:15:57 INFO  [inventory-service] User session created
+2026-03-15 14:16:04 INFO  [order-service] User session created
+2026-03-15 14:16:05 INFO  [payment-service] Request completed in 84 ms
+2026-03-15 14:16:14 INFO  [payment-service] Cache refreshed (85 keys)
+2026-03-15 14:16:14 WARN  [payment-service] Slow query took 1900 ms
+2026-03-15 14:16:15 ERROR [inventory-service] NullPointerException in StockUpdater.apply (sku=9d633f)
+2026-03-15 14:16:17 WARN  [order-service] Retrying call to bank-api (attempt 1)
+2026-03-15 14:16:40 INFO  [inventory-service] Request completed in 70 ms
+2026-03-15 14:17:05 INFO  [inventory-service] Cache refreshed (136 keys)
+2026-03-15 14:17:14 WARN  [auth-service] Slow query took 2077 ms
+2026-03-15 14:17:19 INFO  [order-service] Health check ok
+2026-03-15 14:17:31 INFO  [auth-service] User session created
+2026-03-15 14:17:43 INFO  [payment-service] Cache refreshed (398 keys)
+2026-03-15 14:17:54 INFO  [order-service] User session created
+2026-03-15 14:17:57 ERROR [inventory-service] NullPointerException in StockUpdater.apply (sku=1ce2b2)
+2026-03-15 14:18:01 INFO  [order-service] User session created
+2026-03-15 14:18:10 INFO  [payment-service] Cache refreshed (61 keys)
+2026-03-15 14:18:21 INFO  [inventory-service] Request completed in 179 ms
+2026-03-15 14:18:22 INFO  [payment-service] Health check ok
+2026-03-15 14:18:42 INFO  [auth-service] Cache refreshed (246 keys)
+2026-03-15 14:18:45 INFO  [inventory-service] User session created
+2026-03-15 14:18:56 INFO  [payment-service] Request completed in 104 ms
+2026-03-15 14:19:02 INFO  [payment-service] Cache refreshed (119 keys)
+2026-03-15 14:19:05 INFO  [inventory-service] Health check ok
+2026-03-15 14:19:21 WARN  [payment-service] Retrying call to bank-api (attempt 3)
+2026-03-15 14:19:34 INFO  [order-service] Cache refreshed (206 keys)
+2026-03-15 14:19:47 INFO  [auth-service] Cache refreshed (159 keys)
+2026-03-15 14:19:47 INFO  [payment-service] User session created
+2026-03-15 14:19:51 INFO  [inventory-service] Request completed in 212 ms
+2026-03-15 14:19:59 ERROR [payment-service] Timeout calling bank-api after 3184 ms (txn=217335)

@@ -1,0 +1,22 @@
+{
+  "services": [
+    {
+      "name": "github-status",
+      "url": "https://www.githubstatus.com/api/v2/status.json",
+      "expected_status": 200,
+      "max_latency_ms": 3000
+    },
+    {
+      "name": "python-org",
+      "url": "https://www.python.org",
+      "expected_status": 200,
+      "max_latency_ms": 3000
+    },
+    {
+      "name": "httpbin-500-demo",
+      "url": "https://httpbin.org/status/500",
+      "expected_status": 200,
+      "max_latency_ms": 3000
+    }
+  ]
+}

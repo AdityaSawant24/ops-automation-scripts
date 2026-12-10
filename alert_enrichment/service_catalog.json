@@ -1,0 +1,20 @@
+{
+  "payment-service": {
+    "owner_team": "Payments Platform",
+    "escalation": "payments-oncall@example.com",
+    "runbook": "https://wiki.example.com/runbooks/payment-service",
+    "tier": 1
+  },
+  "order-service": {
+    "owner_team": "Orders",
+    "escalation": "orders-oncall@example.com",
+    "runbook": "https://wiki.example.com/runbooks/order-service",
+    "tier": 2
+  },
+  "reporting-service": {
+    "owner_team": "Data Engineering",
+    "escalation": "data-oncall@example.com",
+    "runbook": "https://wiki.example.com/runbooks/reporting-service",
+    "tier": 3
+  }
+}

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Output files the scripts create
+enriched_alerts.json
+*.log.out
+
+# Secrets and local settings: never commit these
+.env
+*.pem
+*.key
+secrets.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
