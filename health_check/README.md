@@ -33,6 +33,7 @@ Options:
 | `--config` | `services.json` | File listing the endpoints to check |
 | `--timeout` | `10` | Seconds to wait for each request |
 | `--json` | off | Print results as JSON, for piping into other tools |
+| `--only-failures` | off | Show only failed checks in the table. The summary and exit code still count every check |
 
 ## Config format
 

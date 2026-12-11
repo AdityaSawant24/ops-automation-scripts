@@ -64,10 +64,12 @@ def load_config(path):
     return config["services"]
 
 
-def print_table(results):
+def print_table(results, only_failures=False):
     print(f"{'SERVICE':<22} {'STATUS':<8} {'LATENCY':<10} {'RESULT':<8} REASON")
     print("-" * 80)
     for r in results:
+        if only_failures and r["healthy"]:
+            continue
         status = r["status"] if r["status"] is not None else "-"
         latency = f"{r['latency_ms']} ms" if r["latency_ms"] is not None else "-"
         verdict = "PASS" if r["healthy"] else "FAIL"
@@ -82,6 +84,7 @@ def main():
     parser.add_argument("--config", default="services.json", help="path to the services JSON file")
     parser.add_argument("--timeout", type=float, default=10, help="seconds to wait per request")
     parser.add_argument("--json", action="store_true", help="print results as JSON instead of a table")
+    parser.add_argument("--only-failures", action="store_true", help="show only failed checks in the table")
     args = parser.parse_args()
 
     try:
@@ -104,7 +107,7 @@ def main():
     if args.json:
         print(json.dumps(results, indent=2))
     else:
-        print_table(results)
+        print_table(results, only_failures=args.only_failures)
 
     return 0 if all(r["healthy"] for r in results) else 1
 
