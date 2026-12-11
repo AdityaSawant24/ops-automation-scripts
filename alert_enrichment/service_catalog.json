@@ -16,5 +16,11 @@
     "escalation": "data-oncall@example.com",
     "runbook": "https://wiki.example.com/runbooks/reporting-service",
     "tier": 3
+  },
+   "recommendation-api": {
+    "owner_team": "Personalization",
+    "escalation": "personalization-oncall@example.com",
+    "runbook": "https://wiki.example.com/runbooks/recommendation-api",
+    "tier": 2
   }
 }

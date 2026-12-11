@@ -25,8 +25,10 @@ Output with the sample data:
      team:     Orders
      ...
 
-[P3] recommendation-api: Pod restarts above 5 in 10 minutes (OOMKilled)
-     team:     UNKNOWN - add to service catalog
+[P2] recommendation-api: Pod restarts above 5 in 10 minutes (OOMKilled)
+     team:     Personalization
+     escalate: personalization-oncall@example.com
+     runbook:  https://wiki.example.com/runbooks/recommendation-api
      check:    Deployment v1.8.0 25 min before alert
 
 [P4] reporting-service: Nightly export finished late
@@ -38,7 +40,7 @@ Wrote 4 enriched alerts to enriched_alerts.json
 Note the two things it catches:
 
 - The P1 payment alert came 14 minutes after a deployment, so the deployment is the first thing to check.
-- `recommendation-api` is missing from the service catalog. The alert still goes through, but the gap is flagged instead of silently dropped.
+- `recommendation-api` was missing from the service catalog at first. Its alert still went through, marked `UNKNOWN - add to service catalog` instead of being dropped. It has since been added as a tier 2 service.
 
 ## Inputs
 
