@@ -30,6 +30,9 @@ LINE_PATTERN = re.compile(
 
 ERROR_LEVELS = {"ERROR", "FATAL", "CRITICAL"}
 
+# Different apps spell the same level differently. Map them to one name.
+LEVEL_ALIASES = {"WARNING": "WARN", "ERR": "ERROR", "CRIT": "CRITICAL"}
+
 
 def normalize(message):
     """Mask the parts of a message that change every time (ids, numbers),
@@ -54,7 +57,7 @@ def analyze(lines):
             if line.strip():
                 unparsed += 1
             continue
-        level = match["level"]
+        level = LEVEL_ALIASES.get(match["level"], match["level"])
         levels[level] += 1
         if level in ERROR_LEVELS:
             error_messages[normalize(match["message"])] += 1

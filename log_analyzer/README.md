@@ -58,6 +58,8 @@ Options:
 
 Date, time, level, service in square brackets, then the message. Lines in other formats are skipped and counted. To support another format, change `LINE_PATTERN` at the top of the script.
 
+Level spellings are merged before counting: `WARNING` counts as `WARN`, `ERR` as `ERROR` and `CRIT` as `CRITICAL`. Add more in `LEVEL_ALIASES`.
+
 ## Ideas to extend it
 
 - Read JSON logs (one object per line)
