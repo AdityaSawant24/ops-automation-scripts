@@ -21,7 +21,7 @@ Example output:
 [OK  ] cert  python.org                    142 days left (expires 2027-05-01)
 [OK  ] disk  /                              4.8% used, 60.0 GB free
 
-2 OK, 1 need attention
+2 OK, 1 WARN, 0 CRIT
 ```
 
 ## Thresholds

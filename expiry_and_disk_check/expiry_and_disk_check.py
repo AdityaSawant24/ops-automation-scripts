@@ -23,6 +23,7 @@ import shutil
 import socket
 import ssl
 import sys
+from collections import Counter
 from datetime import datetime, timezone
 
 
@@ -93,8 +94,9 @@ def main():
     for level, line in results:
         print(f"[{level:<4}] {line}")
 
-    problems = sum(1 for level, _ in results if level != "OK")
-    print(f"\n{len(results) - problems} OK, {problems} need attention")
+    counts = Counter(level for level, _ in results)
+    problems = counts["WARN"] + counts["CRIT"]
+    print(f"\n{counts['OK']} OK, {counts['WARN']} WARN, {counts['CRIT']} CRIT")
     return 1 if problems else 0
 
 
